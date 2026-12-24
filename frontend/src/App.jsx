@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API_URL = 'http://127.0.0.1:8000/api/students/'
-const LOGIN_API_URL = 'http://127.0.0.1:8000/api/login/'
-const TEACHERS_API_URL = 'http://127.0.0.1:8000/api/teachers/'
-const ATTENDANCE_API_URL = 'http://127.0.0.1:8000/api/attendance/'
-const EXAMS_API_URL = 'http://127.0.0.1:8000/api/exams/'
-const RESULTS_API_URL = 'http://127.0.0.1:8000/api/results/'
-const FEES_API_URL = 'http://127.0.0.1:8000/api/fees/'
+const API_URL = 'https://edusphere-backend-0g9t.onrender.com/api/students/'
+const LOGIN_API_URL = 'https://edusphere-backend-0g9t.onrender.com/api/login/'
+const TEACHERS_API_URL = 'https://edusphere-backend-0g9t.onrender.com/api/teachers/'
+const ATTENDANCE_API_URL = 'https://edusphere-backend-0g9t.onrender.com/api/attendance/'
+const EXAMS_API_URL = 'https://edusphere-backend-0g9t.onrender.com/api/exams/'
+const RESULTS_API_URL = 'https://edusphere-backend-0g9t.onrender.com/api/results/'
+const FEES_API_URL = 'https://edusphere-backend-0g9t.onrender.com/api/fees/'
 
 function App() {
   const [page, setPage] = useState('Dashboard')

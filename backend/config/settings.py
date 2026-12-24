@@ -112,3 +112,6 @@ REST_FRAMEWORK = {
         'rest_framework.permissions.IsAuthenticated',
     ],
 }
+CORS_ALLOWED_ORIGINS = [
+    "https://edu-sphere-institute-management.vercel.app",
+]

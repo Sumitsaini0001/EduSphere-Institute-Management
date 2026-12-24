@@ -6,7 +6,11 @@ SECRET_KEY = 'django-insecure-)so+^rwhq+opqtizy0la78d%@ot6zfsre46gz#^v2yju3@$9x4
 
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1']
+ALLOWED_HOSTS = [
+    'edusphere-backend-0g9t.onrender.com',
+    'localhost',
+    '127.0.0.1',
+]
 
 
 INSTALLED_APPS = [
